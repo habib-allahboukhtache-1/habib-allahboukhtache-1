@@ -54,6 +54,9 @@ Building local-first AI tools, developer platforms, and fast full-stack web prod
         <a href="https://github.com/habib-allahboukhtache-1/CodeLine">
           <img src="https://img.shields.io/badge/Repo-CodeLine-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="CodeLine Repo" />
         </a>
+        <a href="https://code-line-gamma.vercel.app">
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="CodeLine Live Demo" />
+        </a>
       </p>
       <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Docker</code> · <code>CI</code></p>
     </td>
