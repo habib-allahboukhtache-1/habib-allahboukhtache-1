@@ -2,13 +2,13 @@
 
 # Habib Allah Boukhtache
 
-**AI Engineering Student · Full-Stack Web Developer · UI/UX Designer**
+**AI Engineering Student · Full-Stack Engineer · UI/UX Designer**
 
-Building clean, fast web products and AI-powered tools from Algiers, Algeria.
+Building local-first AI tools, developer platforms, and fast full-stack web products from Algiers, Algeria.
 
-[![Email](https://img.shields.io/badge/Email-habib--allah.boukhtache%40ensia.edu.dz-12142B?style=flat-square&logo=gmail&logoColor=white)](mailto:habib-allah.boukhtache@ensia.edu.dz)
-[![GitHub](https://img.shields.io/badge/GitHub-habib--allahboukhtache--1-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/habib-allahboukhtache-1)
-[![Location](https://img.shields.io/badge/Algiers%2C%20Algeria-ENSIA-4F9DFF?style=flat-square)]()
+[![GitHub](https://img.shields.io/badge/GitHub-habib--allahboukhtache--1-0B0D14?style=for-the-badge&logo=github&logoColor=white)](https://github.com/habib-allahboukhtache-1)
+[![Email](https://img.shields.io/badge/Email-habib--allah.boukhtache%40ensia.edu.dz-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habib-allah.boukhtache@ensia.edu.dz)
+[![ENSIA](https://img.shields.io/badge/Algiers%2C%20Algeria-ENSIA%20AI%20Engineering-0891B2?style=for-the-badge)]()
 
 </div>
 
@@ -16,45 +16,66 @@ Building clean, fast web products and AI-powered tools from Algiers, Algeria.
 
 ### About Me
 
-- 🎓 2nd-year Artificial Intelligence Engineering student at **ENSIA** (*National Higher School of Artificial Intelligence*).
-- 🏆 Ranked **8th nationally in Algeria** and **1st in Oran** in the **2025 Baccalaureate** (Mathematics stream, **19.38 / 20**).
-- 💼 **Freelance Web Developer & UI/UX Designer** — shipping responsive web apps from initial Figma wireframe to production delivery.
-- ⚡ Active hackathon builder focused on turning ideas into working, well-designed prototypes fast.
+- **AI Engineering @ ENSIA** — 2nd-year student at the *National Higher School of Artificial Intelligence* (Algiers).
+- **Academic Distinction** — Ranked **8th nationally in Algeria** and **1st in Oran** in the **2025 Baccalaureate** (Mathematics stream, **19.38 / 20**).
+- **Full-Stack & UI/UX** — Designing and shipping end-to-end products from Figma prototypes to hardened production systems.
+- **Builder Mindset** — Drawn to local-first AI tooling, developer infrastructure, sandboxing, and crisp interfaces.
 
 ---
 
-### Featured Projects
+### Top 3 Featured Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/habib-allahboukhtache-1/CodeLine">CodeLine</a></h3>
-      <p><strong>Competitive Programming Platform &amp; Online Judge</strong></p>
+    <td width="33.3%" valign="top">
+      <h3><a href="https://github.com/habib-allahboukhtache-1/locally">Locally</a></h3>
+      <p><strong>Local AI Chat &amp; Agentic IDE</strong></p>
       <p>
-        Interactive LeetCode-style platform featuring a 3D constellation problem universe,
-        frosted-glass UI, Monaco Editor, real-time verdicts, and isolated Docker execution
+        Privacy-first AI workspace running 100% on local hardware (Ollama, LM Studio, llama.cpp).
+        Features streaming chat with thinking collapse &amp; live tok/s telemetry, plus an agentic IDE
+        with Monaco, real <code>tsc</code>/ESLint diagnostics, <code>node-pty</code> terminal, Playwright preview, and undo checkpoints.
+      </p>
+      <p>
+        <a href="https://github.com/habib-allahboukhtache-1/locally">
+          <img src="https://img.shields.io/badge/Repo-locally-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Locally Repo" />
+        </a>
+      </p>
+      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>SQLite</code> · <code>Monaco</code></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3><a href="https://github.com/habib-allahboukhtache-1/CodeLine">CodeLine</a></h3>
+      <p><strong>Competitive Programming &amp; Online Judge</strong></p>
+      <p>
+        Interactive algorithm platform featuring a 3D constellation problem universe,
+        Monaco Editor, real-time verdicts, and isolated Docker execution
         across Python, C++, Java, and JavaScript.
       </p>
       <p>
-        <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind</code> · <code>Supabase</code> · <code>Docker</code>
+        <a href="https://github.com/habib-allahboukhtache-1/CodeLine">
+          <img src="https://img.shields.io/badge/Repo-CodeLine-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="CodeLine Repo" />
+        </a>
       </p>
+      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Docker</code> · <code>CI</code></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Job Hunter</h3>
+    <td width="33.3%" valign="top">
+      <h3><a href="https://github.com/habib-allahboukhtache-1/Job-Hunter">Job Hunter</a></h3>
       <p><strong>Automated Job Offer Aggregator</strong></p>
       <p>
-        Web application that scrapes job boards across the web to collect hundreds of active
-        openings into a clean, searchable feed and links each listing directly to its
-        official application page.
+        Scrapes job boards across the web to aggregate active openings into a fast,
+        searchable feed and links each listing directly to its official application page.
       </p>
       <p>
-        <code>Web Scraping</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>React</code>
+        <a href="https://github.com/habib-allahboukhtache-1/Job-Hunter">
+          <img src="https://img.shields.io/badge/Repo-Job--Hunter-10B981?style=flat-square&logo=github&logoColor=white" alt="Job Hunter Repo" />
+        </a>
+        <a href="https://job-hunter-psi-three.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="Job Hunter Live Demo" />
+        </a>
       </p>
+      <p><code>React 19</code> · <code>Vite 8</code> · <code>Express 5</code> · <code>Prisma 5</code> · <code>Supabase</code></p>
     </td>
   </tr>
 </table>
-
-> **Also built:** **Local Chat** — a local-first web interface that detects AI models installed on your machine and lets you chat with them in a ChatGPT-style UI.
 
 ---
 
@@ -62,18 +83,18 @@ Building clean, fast web products and AI-powered tools from Algiers, Algeria.
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Frontend & UI** | `React`, `Next.js`, `TypeScript`, `JavaScript`, `Tailwind CSS`, `HTML5`, `CSS3` |
-| **Backend & Infra** | `Node.js`, `Supabase`, `Postgres (RLS)`, `Docker`, `GitHub Actions` |
-| **AI / Machine Learning** | `Python`, `PyTorch`, `TensorFlow`, `scikit-learn` |
-| **Design & Tooling** | `Figma`, `Wireframing & Prototyping`, `Git`, `GitHub`, `Web Scraping` |
+| **Frontend & UI** | `React`, `Next.js`, `TypeScript`, `JavaScript`, `Tailwind CSS`, `Motion`, `Monaco Editor` |
+| **Backend & Data** | `Node.js`, `Express`, `Prisma`, `SQLite`, `PostgreSQL`, `Supabase (RLS)`, `WebSockets` |
+| **AI & Systems** | `Python`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Ollama`, `C++`, `Docker`, `Playwright` |
+| **Design & Tooling** | `Figma`, `UI/UX Systems`, `Git`, `GitHub Actions`, `Vitest` |
 
 ---
 
 ### GitHub Overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=habib-allahboukhtache-1&show_icons=true&hide_border=true&bg_color=0d1117&title_color=4f9dff&icon_color=ff7a4d&text_color=e6edf3" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habib-allahboukhtache-1&layout=compact&hide_border=true&bg_color=0d1117&title_color=4f9dff&text_color=e6edf3" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=habib-allahboukhtache-1&show_icons=true&hide_border=true&bg_color=0b0d14&title_color=8b5cf6&icon_color=22d3ee&text_color=e6edf3" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habib-allahboukhtache-1&layout=compact&hide_border=true&bg_color=0b0d14&title_color=8b5cf6&text_color=e6edf3" alt="Top Languages" />
 </div>
 
 ---
@@ -81,4 +102,4 @@ Building clean, fast web products and AI-powered tools from Algiers, Algeria.
 ### Languages & Contact
 
 - **Languages:** Arabic (Native) · English (B2/C1) · French (B1/B2)
-- **Reach me:** [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz)
+- **Email:** [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz)
