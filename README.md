@@ -2,77 +2,89 @@
 
 # Habib Allah Boukhtache
 
-**AI Engineering Student · Full-Stack Engineer · UI/UX Designer**
+**AI Engineering Student · Software Developer · Product Builder**
 
-Building local-first AI tools, developer platforms, and fast full-stack web products from Algiers, Algeria.
+Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I build local-first AI tools, developer platforms, and production web products.
 
-[![GitHub](https://img.shields.io/badge/GitHub-habib--allahboukhtache--1-0B0D14?style=for-the-badge&logo=github&logoColor=white)](https://github.com/habib-allahboukhtache-1)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7abib--portfolio.vercel.app-A18A68?style=for-the-badge&logo=vercel&logoColor=white)](https://7abib-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-habib--allah--boukhtache-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habib-allah-boukhtache-177278383)
 [![Email](https://img.shields.io/badge/Email-habib--allah.boukhtache%40ensia.edu.dz-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habib-allah.boukhtache@ensia.edu.dz)
-[![ENSIA](https://img.shields.io/badge/Algiers%2C%20Algeria-ENSIA%20AI%20Engineering-0891B2?style=for-the-badge)]()
+
+<a href="https://7abib-portfolio.vercel.app">
+  <img src="https://7abib-portfolio.vercel.app/og.jpg" alt="Habib Allah Boukhtache — portfolio preview" width="100%" />
+</a>
+
+### 👉 [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz) · [7abib-portfolio.vercel.app](https://7abib-portfolio.vercel.app)
 
 </div>
 
 ---
 
-### About Me
+### About
 
-- **AI Engineering @ ENSIA** — 2nd-year student at the *National Higher School of Artificial Intelligence* (Algiers).
-- **Academic Distinction** — Ranked **8th nationally in Algeria** and **1st in Oran** in the **2025 Baccalaureate** (Mathematics stream, **19.38 / 20**).
-- **Full-Stack & UI/UX** — Designing and shipping end-to-end products from Figma prototypes to hardened production systems.
-- **Builder Mindset** — Drawn to local-first AI tooling, developer infrastructure, sandboxing, and crisp interfaces.
+- 🎓 **AI Engineering @ ENSIA** — National Higher School of Artificial Intelligence, Algiers (2nd year)
+- 🏆 **Academic distinction** — Ranked **8th nationally in Algeria** and **1st in Oran** in the **2025 Baccalaureate** (Mathematics stream, **19.38 / 20**)
+- 🛠️ **Builder mindset** — I learn by shipping: local-first AI tooling, hardened developer infrastructure, and interfaces that feel considered rather than assembled
+- 🗣️ **Languages:** Arabic (native) · English (B2/C1) · French (B1/B2)
 
 ---
 
-### Top 3 Featured Projects
+### Featured projects
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/locally">Locally</a></h3>
-      <p><strong>Local AI Chat &amp; Agentic IDE</strong></p>
+      <p><strong>Privacy-first local AI workspace</strong></p>
       <p>
-        Privacy-first AI workspace running 100% on local hardware (Ollama, LM Studio, llama.cpp).
-        Features streaming chat with thinking collapse &amp; live tok/s telemetry, plus an agentic IDE
-        with Monaco, real <code>tsc</code>/ESLint diagnostics, <code>node-pty</code> terminal, Playwright preview, and undo checkpoints.
+        Streaming chat and an agentic IDE running 100% on your own hardware —
+        Ollama, LM Studio, llama.cpp &amp; any OpenAI-compatible local runtime.
+        Monaco editor with real <code>tsc</code>/ESLint diagnostics, integrated
+        terminal, live app preview, and one-click checkpoints around every agent task.
       </p>
       <p>
         <a href="https://github.com/habib-allahboukhtache-1/locally">
-          <img src="https://img.shields.io/badge/Repo-locally-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Locally Repo" />
+          <img src="https://img.shields.io/badge/Repo-locally-8B5CF6?style=flat-square&logo=github&logoColor=white" alt="Locally repository" />
+        </a>
+        <a href="https://7abib-portfolio.vercel.app/projects/locally">
+          <img src="https://img.shields.io/badge/Case-Study-A18A68?style=flat-square" alt="Locally case study" />
         </a>
       </p>
       <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>SQLite</code> · <code>Monaco</code></p>
     </td>
     <td width="33.3%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/CodeLine">CodeLine</a></h3>
-      <p><strong>Competitive Programming &amp; Online Judge</strong></p>
+      <p><strong>Competitive programming platform &amp; online judge</strong></p>
       <p>
-        Interactive algorithm platform featuring a 3D constellation problem universe,
-        Monaco Editor, real-time verdicts, and isolated Docker execution
-        across Python, C++, Java, and JavaScript.
+        Explore problems across a constellation universe, write in a Monaco
+        workbench, and get streamed verdicts. Untrusted code executes in
+        hardened per-language Docker sandboxes (Python, C++, Java, JavaScript)
+        — no network, read-only rootfs, strict resource limits.
       </p>
       <p>
         <a href="https://github.com/habib-allahboukhtache-1/CodeLine">
-          <img src="https://img.shields.io/badge/Repo-CodeLine-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="CodeLine Repo" />
+          <img src="https://img.shields.io/badge/Repo-CodeLine-0EA5E9?style=flat-square&logo=github&logoColor=white" alt="CodeLine repository" />
         </a>
         <a href="https://code-line-gamma.vercel.app">
-          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="CodeLine Live Demo" />
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="CodeLine live demo" />
         </a>
       </p>
-      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Docker</code> · <code>CI</code></p>
+      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Docker</code> · <code>GitHub Actions</code></p>
     </td>
     <td width="33.3%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/Job-Hunter">Job Hunter</a></h3>
-      <p><strong>Automated Job Offer Aggregator</strong></p>
+      <p><strong>Automated job &amp; internship discovery</strong></p>
       <p>
-        Scrapes job boards across the web to aggregate active openings into a fast,
-        searchable feed and links each listing directly to its official application page.
+        A pipeline that collects roles from APIs, RSS, and Hacker News every
+        six hours, merges cross-board duplicates with fuzzy matching, scores
+        each match 0–100% against your profile, and emails digests — each job once.
       </p>
       <p>
         <a href="https://github.com/habib-allahboukhtache-1/Job-Hunter">
-          <img src="https://img.shields.io/badge/Repo-Job--Hunter-10B981?style=flat-square&logo=github&logoColor=white" alt="Job Hunter Repo" />
+          <img src="https://img.shields.io/badge/Repo-Job--Hunter-10B981?style=flat-square&logo=github&logoColor=white" alt="Job Hunter repository" />
         </a>
         <a href="https://job-hunter-psi-three.vercel.app/">
-          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="Job Hunter Live Demo" />
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="Job Hunter live demo" />
         </a>
       </p>
       <p><code>React 19</code> · <code>Vite 8</code> · <code>Express 5</code> · <code>Prisma 5</code> · <code>Supabase</code></p>
@@ -80,29 +92,70 @@ Building local-first AI tools, developer platforms, and fast full-stack web prod
   </tr>
 </table>
 
----
-
-### Tech Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **Frontend & UI** | `React`, `Next.js`, `TypeScript`, `JavaScript`, `Tailwind CSS`, `Motion`, `Monaco Editor` |
-| **Backend & Data** | `Node.js`, `Express`, `Prisma`, `SQLite`, `PostgreSQL`, `Supabase (RLS)`, `WebSockets` |
-| **AI & Systems** | `Python`, `PyTorch`, `TensorFlow`, `scikit-learn`, `Ollama`, `C++`, `Docker`, `Playwright` |
-| **Design & Tooling** | `Figma`, `UI/UX Systems`, `Git`, `GitHub Actions`, `Vitest` |
+> Also built: [**ENSIA Dormitory Management**](https://github.com/habib-allahboukhtache-1/ensia-dorm-management) — a four-layer C++17 / Qt desktop system for dormitory allocation and restaurant menus, with JSON persistence and corruption recovery.
 
 ---
 
-### GitHub Overview
+### 🏆 Recognition
+
+**Ideathon Winner — KOLAG (December 2026).** First-place team award at the ideathon organized by the **Open Source Club of the University of Algiers 1**, in partnership with **BrainerX** (BrainerXtour program). We identified a university-related problem, designed a proposed solution, and pitched it live. KOLAG is now being explored for development through the ENSIA incubator.
+→ [Read the KOLAG story on my portfolio](https://7abib-portfolio.vercel.app/kolag)
+
+---
+
+### Tech stack
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,php,py,js,ts" alt="C, C++, PHP, Python, JavaScript, TypeScript" />
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,threejs,tailwind,bootstrap" alt="HTML, CSS, React, Next.js, Three.js, Tailwind CSS, Bootstrap" />
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel" alt="Node.js, Express, FastAPI, Laravel" />
+
+**AI / ML & Data**
+<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="PyTorch, TensorFlow, scikit-learn" />
+<br/>
+<sub>NumPy · pandas · Hugging Face · LLMs · RAG · AI agents</sub>
+
+**Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase,firebase" alt="MySQL, PostgreSQL, SQLite, Supabase, Firebase" />
+<br/>
+<sub>Oracle Database</sub>
+
+**Cloud, DevOps & Hosting**
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,git,docker,kubernetes,aws,azure,gcp,vercel,netlify" alt="Linux, Git, Docker, Kubernetes, AWS, Azure, Google Cloud, Vercel, Netlify" />
+<br/>
+<sub>GitHub Actions · Render · Railway · GitHub Pages</sub>
+
+**Platforms & tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=github,gitlab,postman,replit,figma" alt="GitHub, GitLab, Postman, Replit, Figma" />
+<br/>
+<sub>Clerk · Auth0 · Resend · Claude · OpenAI · OpenRouter · Replicate · Ollama · Google Colab · Kaggle · Canva · Linear · n8n</sub>
+
+---
+
+### GitHub overview
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=habib-allahboukhtache-1&show_icons=true&hide_border=true&bg_color=0b0d14&title_color=8b5cf6&icon_color=22d3ee&text_color=e6edf3" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habib-allahboukhtache-1&layout=compact&hide_border=true&bg_color=0b0d14&title_color=8b5cf6&text_color=e6edf3" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=habib-allahboukhtache-1&show_icons=true&hide_border=true&bg_color=131310&title_color=c0a780&icon_color=c0a780&text_color=d6d1c5" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=habib-allahboukhtache-1&layout=compact&hide_border=true&bg_color=131310&title_color=c0a780&text_color=d6d1c5" alt="Top languages" />
 </div>
 
 ---
 
-### Languages & Contact
+<div align="center">
 
-- **Languages:** Arabic (Native) · English (B2/C1) · French (B1/B2)
-- **Email:** [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz)
+**🌐 Portfolio:** [7abib-portfolio.vercel.app](https://7abib-portfolio.vercel.app) · **✉️** [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz) · **💼** [LinkedIn](https://www.linkedin.com/in/habib-allah-boukhtache-177278383)
+
+*"I build things worth using."*
+
+</div>
