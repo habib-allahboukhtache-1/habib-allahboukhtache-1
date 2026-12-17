@@ -11,7 +11,7 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
 [![Email](https://img.shields.io/badge/Email-habib--allah.boukhtache%40ensia.edu.dz-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habib-allah.boukhtache@ensia.edu.dz)
 
 <a href="https://7abib-portfolio.vercel.app">
-  <img src="https://7abib-portfolio.vercel.app/og.jpg" alt="Habib Allah Boukhtache — portfolio preview" width="100%" />
+  <img src="https://raw.githubusercontent.com/habib-allahboukhtache-1/7Abib_Portfolio/main/public/images/portfolio-hero-dark.jpg" alt="Habib Allah Boukhtache — portfolio hero in dark mode" width="100%" />
 </a>
 
 ### 👉 [habib-allah.boukhtache@ensia.edu.dz](mailto:habib-allah.boukhtache@ensia.edu.dz) · [7abib-portfolio.vercel.app](https://7abib-portfolio.vercel.app)
