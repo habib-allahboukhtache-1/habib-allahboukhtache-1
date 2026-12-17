@@ -98,7 +98,7 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
 
 ### 🏆 Recognition
 
-**Ideathon Winner — KOLAG (December 2026).** First-place team award at the ideathon organized by the **Open Source Club of the University of Algiers 1**, in partnership with **BrainerX** (BrainerXtour program). We identified a university-related problem, designed a proposed solution, and pitched it live. KOLAG is now being explored for development through the ENSIA incubator.
+**Ideathon Winner — KOLAG (December 2026).** First-place team award at the ideathon organized by the **Open Source Club of the University of Algiers 1**, in partnership with **BrainerX** (BrainerXtour program). We identified a university-related problem, designed a proposed solution, and pitched it live.
 → [Read the KOLAG story on my portfolio](https://7abib-portfolio.vercel.app/kolag)
 
 ---
