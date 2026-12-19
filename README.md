@@ -92,7 +92,35 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
   </tr>
 </table>
 
-> Also built: [**ENSIA Dormitory Management**](https://github.com/habib-allahboukhtache-1/ensia-dorm-management) — a four-layer C++17 / Qt desktop system for dormitory allocation and restaurant menus, with JSON persistence and corruption recovery.
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h3><a href="https://github.com/habib-allahboukhtache-1/DataLens">DataLens</a></h3>
+      <p><strong>Self-hosted data science workspace</strong></p>
+      <p>
+        Upload CSVs, profile them with real statistics (quality report, exact
+        distributions, Pearson/Spearman correlations), clean them through
+        validated preview-before-apply pipelines that always produce a new
+        derived dataset, and train/compare classification &amp; regression
+        models with held-out test metrics. Includes a dataset-aware AI
+        assistant restricted to validated read-only tools, multi-user accounts
+        with per-user data isolation, optional CUDA acceleration with honest
+        CPU fallback, and SQLite or PostgreSQL storage.
+      </p>
+      <p>
+        <a href="https://github.com/habib-allahboukhtache-1/DataLens">
+          <img src="https://img.shields.io/badge/Repo-DataLens-7C3AED?style=flat-square&logo=github&logoColor=white" alt="DataLens repository" />
+        </a>
+        <a href="https://dataworkbench-frontend.onrender.com">
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=render&logoColor=white" alt="DataLens live demo" />
+        </a>
+      </p>
+      <p><code>Next.js 15</code> · <code>TypeScript</code> · <code>FastAPI</code> · <code>Polars</code> · <code>scikit-learn</code> · <code>SQLite/PostgreSQL</code> · <code>Docker</code></p>
+    </td>
+  </tr>
+</table>
+
+> Also built: [**ENSIA Dormitory Management**](https://github.com/habib-allahboukhtache-1/ensia-dorm-management) - a four-layer C++17 / Qt desktop system for dormitory allocation and restaurant menus, with JSON persistence and corruption recovery.
 
 ---
 
