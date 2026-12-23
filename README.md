@@ -33,7 +33,27 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/habib-allahboukhtache-1/Relay">Relay</a></h3>
+      <p><strong>Distributed task processing platform</strong></p>
+      <p>
+        Durable queues, workers, schedules and workflows behind one control
+        plane - with official Python and TypeScript SDKs published on PyPI
+        and npm, retries, dead letters, webhooks, and a live operations
+        console. At-least-once execution with idempotent submission, leases
+        and fenced writes.
+      </p>
+      <p>
+        <a href="https://github.com/habib-allahboukhtache-1/Relay">
+          <img src="https://img.shields.io/badge/Repo-Relay-45D69B?style=flat-square&logo=github&logoColor=white" alt="Relay repository" />
+        </a>
+        <a href="https://relay-habib-try.vercel.app/">
+          <img src="https://img.shields.io/badge/Live-Demo-111827?style=flat-square&logo=vercel&logoColor=white" alt="Relay live demo" />
+        </a>
+      </p>
+      <p><code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>Next.js 16</code> · <code>Python &amp; TypeScript SDKs</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/locally">Locally</a></h3>
       <p><strong>Privacy-first local AI workspace</strong></p>
       <p>
@@ -52,7 +72,9 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
       </p>
       <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>SQLite</code> · <code>Monaco</code></p>
     </td>
-    <td width="33.3%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/CodeLine">CodeLine</a></h3>
       <p><strong>Competitive programming platform &amp; online judge</strong></p>
       <p>
@@ -71,7 +93,7 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
       </p>
       <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Supabase</code> · <code>Docker</code> · <code>GitHub Actions</code></p>
     </td>
-    <td width="33.3%" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/habib-allahboukhtache-1/Job-Hunter">Job Hunter</a></h3>
       <p><strong>Automated job &amp; internship discovery</strong></p>
       <p>
@@ -119,8 +141,6 @@ Second-year Artificial Intelligence Engineering at ENSIA — Algiers, Algeria. I
     </td>
   </tr>
 </table>
-
-> Also built: [**ENSIA Dormitory Management**](https://github.com/habib-allahboukhtache-1/ensia-dorm-management) - a four-layer C++17 / Qt desktop system for dormitory allocation and restaurant menus, with JSON persistence and corruption recovery.
 
 ---
 
